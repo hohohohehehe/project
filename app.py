@@ -12,7 +12,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/":
-            slef._send(200, {"message": "Service is running"})
+            self._send(200, {"message": "Service is running"})
 
         elif self.path == "/tasks":
             self._send(200, tasks)
